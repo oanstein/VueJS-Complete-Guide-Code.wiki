@@ -66,6 +66,8 @@ const mutations = {
                 quantity: quantity
             });
         }
+        
+        // Update user's funds
         state.funds -= stockPrice * quantity;
     },
     // Other Code
