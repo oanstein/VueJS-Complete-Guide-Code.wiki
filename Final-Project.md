@@ -12,3 +12,28 @@ https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_proje
     </button>
 </div>
 ```
+
+#### Example: Vuex, state management and Store.js
+
+[/store/store.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/store/store.js)
+
+```Javascript
+import Vue from 'vue';
+import Vuex from 'vuex';
+
+import stocks from './modules/stocks';
+import portfolio from './modules/portfolio';
+
+import * as actions from './actions';
+
+Vue.use(Vuex);
+
+export default new Vuex.Store({
+    actions,
+    modules: {
+        stocks,
+        portfolio
+    }
+});
+```
+
