@@ -1,4 +1,4 @@
-https://github.com/oanstein/VueJS-Complete-Guide/tree/master/01_dom_interaction/01_events_and_methods
+https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/01_dom_interaction/01_events_and_methods
 
 ```html
 <!DOCTYPE html>
