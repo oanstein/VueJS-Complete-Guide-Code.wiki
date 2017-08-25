@@ -98,7 +98,14 @@ methods: {
 ```Javascript
 const getters = {
     stockPortfolio (state, getters) {
+        
+        // Problem: only ids in stocks array, I need to access the stocks module; 
+        // Solution: .map() allows to transform each element in the array.
         return state.stocks.map(stock => {
+
+            // 'getters' refers to global store.js (vuex)
+            // 'stock' refers to stock of current .map()
+            // 'element' refers to stock array of _all_ the stocks in the global store
             const record = getters.stocks.find(element => element.id == stock.id);
             return {
                 id: stock.id,
@@ -108,6 +115,8 @@ const getters = {
             }
         });
     },
+    
+    // Get the user's funds 
     funds (state) {
       return state.funds;
     }
