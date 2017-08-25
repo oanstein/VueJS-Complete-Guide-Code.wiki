@@ -89,3 +89,27 @@ methods: {
     }
 }
 ```
+
+***
+
+#### Example: Getters
+[/src/store/modules/portfolio.js#L41](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/store/modules/portfolio.js#L41)
+
+```Javascript
+const getters = {
+    stockPortfolio (state, getters) {
+        return state.stocks.map(stock => {
+            const record = getters.stocks.find(element => element.id == stock.id);
+            return {
+                id: stock.id,
+                quantity: stock.quantity,
+                name: record.name,
+                price: record.price
+            }
+        });
+    },
+    funds (state) {
+      return state.funds;
+    }
+};
+```
