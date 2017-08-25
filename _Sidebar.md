@@ -2,8 +2,8 @@
 * **00 [Home](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki)**
 * **01 [DOM Interactions](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/DOM-Interaction)**
     * 01 [Events and Methods](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Events-and-Methods)
-    * 02 [HTML Binding](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/html_binding)
-    * 03_computed_props
+    * 02 [HTML Binding](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/HTML-Binding)
+    * 03 [Computed Props](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Computed-Props)
     * 04_conditional_and_lists
     * 05_filters
     * 06_components
