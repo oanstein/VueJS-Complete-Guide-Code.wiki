@@ -42,3 +42,43 @@ export default new Vuex.Store({
 If you're using Vuex version 2.1 or higher, you may use its auto-namespacing feature to avoid having to set up all the namespaces manually. You may learn more about it here: https://github.com/vuejs/vuex/releases/tag/v2.1.0
 
 ***
+
+#### Example: Mutations 
+
+Use destructuring to get `{stockId, quantity, stockPrice}`; This also represents the order in Stock.vue of the buyStock() method.
+
+[/src/store/modules/portfolio.js#L7](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/store/modules/portfolio.js#L7)
+
+```Javascript
+const mutations = {
+    'BUY_STOCK'(state, {stockId, quantity, stockPrice}) {
+        const record = state.stocks.find(element => element.id == stockId);
+        if (record) {
+            record.quantity += quantity;
+        } else {
+            state.stocks.push({
+                id: stockId,
+                quantity: quantity
+            });
+        }
+        state.funds -= stockPrice * quantity;
+    },
+    // Other Code
+};
+```
+
+[/src/components/stocks/Stock.vue#L56](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/components/stocks/Stock.vue#L56)
+
+```Javascript
+methods: {
+    buyStock() {
+        const order = {
+            stockId: this.stock.id,
+            stockPrice: this.stock.price,
+            quantity: this.quantity
+        };
+        this.$store.dispatch('buyStock', order);
+        this.quantity = 0;
+    }
+}
+```
