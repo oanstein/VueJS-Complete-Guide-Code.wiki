@@ -1,4 +1,4 @@
-#### Disable button by default
+#### Example: Disable button by default unless isInteger
 
 https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/components/stocks/Stock.vue#L20
 
