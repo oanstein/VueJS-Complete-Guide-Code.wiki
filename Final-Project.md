@@ -45,14 +45,20 @@ If you're using Vuex version 2.1 or higher, you may use its auto-namespacing fea
 
 #### Example: Mutations 
 
-Use destructuring to get `{stockId, quantity, stockPrice}`; This also represents the order in Stock.vue of the buyStock() method.
+Use destructuring to get `{stockId, quantity, stockPrice}`. This also represents the order in Stock.vue of the buyStock() method; otherwise you couldn't pull it out.
 
 [/src/store/modules/portfolio.js#L7](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/store/modules/portfolio.js#L7)
 
 ```Javascript
 const mutations = {
     'BUY_STOCK'(state, {stockId, quantity, stockPrice}) {
+        // Check if there is a record; 
+        // find something in array; 
+        // loop through function and check if element id is present 
         const record = state.stocks.find(element => element.id == stockId);
+        
+        // if record is set; update quantity (I have an item in my array)
+        // else add new portfolio object to array
         if (record) {
             record.quantity += quantity;
         } else {
