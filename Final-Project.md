@@ -53,8 +53,7 @@ Use destructuring to get `{stockId, quantity, stockPrice}`. This also represents
 const mutations = {
     'BUY_STOCK'(state, {stockId, quantity, stockPrice}) {
         // Check if there is a record; 
-        // find something in array; 
-        // loop through function and check if element id is present 
+        // loop through array and check if element id is present 
         const record = state.stocks.find(element => element.id == stockId);
         
         // if record is set; update quantity (I have an item in my array)
