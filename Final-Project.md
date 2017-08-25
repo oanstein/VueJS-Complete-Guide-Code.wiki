@@ -1,6 +1,6 @@
 #### Example: Disable button by default unless isInteger
 
-https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/components/stocks/Stock.vue#L20
+[/src/components/stocks/Stock.vue#L20](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/components/stocks/Stock.vue#L20)
 
 ```Vue
 <div class="pull-right">
@@ -17,7 +17,7 @@ https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_proje
 
 #### Example: Vuex, state management and Store.js
 
-[/store/store.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/store/store.js)
+[src/store/store.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/store/store.js)
 
 ```Javascript
 import Vue from 'vue';
