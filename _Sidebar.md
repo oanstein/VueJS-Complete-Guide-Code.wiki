@@ -1,4 +1,5 @@
 ## Index
+* **00 [Home](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki)**
 * **01 [DOM Interactions](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/DOM-Interaction)**
     * 01 [Events and Methods](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Events-and-Methods)
     * 02_html_binding
