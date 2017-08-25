@@ -55,7 +55,7 @@
 * **17_vuex**
     * state_management
     * vuex_master
-* **18_final_project**
+* **18 [Final Project](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Final-Project)**
     * the_stock_trader_app
 * Assignment_7
 * VueImages
