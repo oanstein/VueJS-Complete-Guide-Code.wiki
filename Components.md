@@ -31,22 +31,29 @@ https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/06_components/
     
     //Locally
     var cmp = {
+
       data: function() {
         return { status: 'Critical' };
       },
+
       template: '<p>Server Status: {{ status }} (<button @click="changeStatus">Change</button>)</p>',
+      
       methods: {
         changeStatus: function() {
           this.status = 'Normal';
         }
       }
     };
+
+    // App 1
     new Vue({
       el: '#app',
       components: {
         'my-cmp': cmp
       }
     });
+    
+    // App 2
     new Vue({
       el: '#app2'
     });
