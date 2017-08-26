@@ -6,7 +6,7 @@
     * 03 [Computed Props](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Computed-Props)
     * 04_conditional_and_lists
     * 05_filters
-    * 06_components
+    * 06 [Components](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Components)
     * 07_disable_rerendering
     * 08_raw_html
     * 09_events
