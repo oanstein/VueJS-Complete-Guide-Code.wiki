@@ -6,6 +6,7 @@ Support Max: [The Vue-JS 2 Complete Guide course on Udemy](https://www.udemy.com
 * [Awesome Vue.js](https://github.com/vuejs/awesome-vue) – A curated list of awesome things related to Vue.js 
 * Tutorials
     * goRails (Video) – [Using vueJS with Rails](https://gorails.com/series/using-vuejs-with-rails)
+    * Laracasts (Video) – [Learn Vue 2: Step By Step](https://laracasts.com/series/learn-vue-2-step-by-step)
 * Frameworks for VueJS
     * [Quasar](https://github.com/quasarframework/quasar)
     * [Bootstrap Vue](https://bootstrap-vue.js.org/)
