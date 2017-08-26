@@ -56,7 +56,7 @@ const mutations = {
         // loop through array and check if element id is present 
         const record = state.stocks.find(element => element.id == stockId);
         
-        // if record is set; update quantity (I have an item in my array)
+        // if record is set (array not empty); update quantity
         // else add new portfolio object to array
         if (record) {
             record.quantity += quantity;
