@@ -12,3 +12,5 @@ Support Max: [The Vue-JS 2 Complete Guide course on Udemy](https://www.udemy.com
 * Frameworks for VueJS
     * [Quasar](https://github.com/quasarframework/quasar)
     * [Bootstrap Vue](https://bootstrap-vue.js.org/)
+    * [Bulma](http://bulma.io/) – A modern CSS framework based on Flexbox
+        * [Bulma Vue](https://github.com/vue-bulma)
