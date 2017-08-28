@@ -44,7 +44,7 @@
 * **13_filters_and_mixins**
     * assignment_filters_and_mixins
     * filters_and_mixins
-* **14_animations_and_transitions**
+* **14 [Animations and Transitions](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Animations-and-Transitions)**
     * [Monster Slayer with Animations](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Monster-Slayer-with-Animations)
     * animations
     * assignment-super-quiz
