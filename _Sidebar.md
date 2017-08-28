@@ -47,7 +47,7 @@
 * **14 [Animations and Transitions](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Animations-and-Transitions)**
     * [Monster Slayer with Animations](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Monster-Slayer-with-Animations)
     * [Animations](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Animations)
-    * assignment-super-quiz
+    * [Assignment: Super Quiz](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Assignment:-Super-Quiz)
 * **15_http**
     * vue-resource
 * **16_routing**
