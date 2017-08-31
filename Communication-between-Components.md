@@ -44,7 +44,7 @@ new Vue({
         this.userAge = 30;
         // this.$emit('ageWasEdited', this.userAge);
         // eventBus.$emit('ageWasEdited', this.userAge);
-        eventBus.changeAge(this.userAge);
+        eventBus.changeAge(this.userAge); // This method is defined in eventBus and triggers 'ageWasEdited'
       }
     }
   }
@@ -77,13 +77,14 @@ new Vue({
   import { eventBus } from '../main';
   export default {
     props: {
-      // Code
+      // Other Code
       userAge: Number
     },
     methods: {
-      // Code
+      // Other Code
     },
     created () {
+      // Triggered when $emit 'ageWasEdited'
       eventBus.$on('ageWasEdited', (age) => {
         this.userAge = age;
       });
