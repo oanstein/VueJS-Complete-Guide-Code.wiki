@@ -30,7 +30,7 @@
 * **05_vue_cli**
 * **06_components**
 * **07_component_assignment**
-* **08_communication_btn_cmps**
+* **08 [Communication between Components](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Communication-between-Components)**
 * **09_advanced_components**
     * Assignment_8
     * advanced_components
