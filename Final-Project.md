@@ -1,3 +1,7 @@
+https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/18_final_project/the_stock_trader_app
+
+***
+
 #### Example: Disable button by default unless isInteger
 
 [/src/components/stocks/Stock.vue#L20](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/18_final_project/the_stock_trader_app/src/components/stocks/Stock.vue#L20)
