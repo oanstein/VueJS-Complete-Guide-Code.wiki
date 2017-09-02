@@ -1,5 +1,6 @@
 https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/02_conditionals_and_lists/02_v_for
 
+Vue.js Documentation: https://vuejs.org/v2/guide/list.html
 ***
 
 #### Example: v-for
