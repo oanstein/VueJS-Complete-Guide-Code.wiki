@@ -21,7 +21,7 @@
     * Exercise 4
 * **02_conditionals_and_lists**
     * 01_v_if
-    * 02_v_for
+    * 02 [v-for](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/v-for)
     * Exercise
 * **03_monster_slayer**
 * **04_vue_instance**
