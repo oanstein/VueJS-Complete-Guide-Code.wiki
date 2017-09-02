@@ -62,3 +62,36 @@ Vue.js documentation: https://vuejs.org/v2/guide/list.html
 </body>
 </html>
 ```
+
+***
+
+#### Example: v-for with binding
+
+https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/72e0eccad9b0698b82a027572f24e5dcda6811d9/18_final_project/the_stock_trader_app/src/components/portfolio/Portfolio.vue
+
+```Vue
+<template>
+    <div>
+       <!-- 
+         With ":stock" the item is accessible in the component.
+         Note: In 2.2.0+, when using v-for with a component, a key is now required.
+       //-->
+        <app-stock v-for="stock in stocks" :stock="stock" key="stock.id"></app-stock>
+    </div>
+</template>
+
+<script>
+    import {mapGetters} from 'vuex';
+    import Stock from './Stock.vue';
+    export default {
+        computed: {
+            ...mapGetters({
+                stocks: 'stockPortfolio'
+            })
+        },
+        components: {
+            appStock: Stock
+        }
+    }
+</script>
+```
