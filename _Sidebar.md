@@ -19,7 +19,7 @@
     * Exercise 2
     * Exercise 3
     * Exercise 4
-* **02_conditionals_and_lists**
+* **02 [Conditionals and Lists](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Conditionals-and-Lists)**
     * 01_v_if
     * 02 [v-for](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/v-for)
     * Exercise
