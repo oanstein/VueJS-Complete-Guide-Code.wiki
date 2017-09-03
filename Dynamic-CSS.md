@@ -1,4 +1,4 @@
-Vue.js Documentation: https://vuejs.org/v2/guide/class-and-style.html
+Vue.js documentation: https://vuejs.org/v2/guide/class-and-style.html
 
 ***
 
