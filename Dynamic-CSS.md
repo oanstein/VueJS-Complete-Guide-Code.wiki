@@ -1,6 +1,8 @@
-https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/01_dom_interaction/13_dynamic_css
+Vue.js Documentation: https://vuejs.org/v2/guide/class-and-style.html
 
 ***
+
+https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/01_dom_interaction/13_dynamic_css
 
 ```Vue
 <!DOCTYPE html>
