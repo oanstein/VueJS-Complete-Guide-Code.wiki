@@ -13,7 +13,7 @@
     * 10_two_way_binding
     * 11_computed_counts
     * 12_shorthand
-    * 13_dynamic_css
+    * 13 [Dynamic CSS](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Dynamic-CSS)
     * 14_using_style
     * Exercise 1
     * Exercise 2
