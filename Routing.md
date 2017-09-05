@@ -227,3 +227,24 @@ const router = new VueRouter({
 })
 // Other Code
 ```
+
+https://github.com/vuejs/vue-router/blob/dev/examples/route-props/Hello.vue
+```Vue
+<template>
+  <div>
+    <h2 class="hello">Hello {{name}}</h2>
+  </div>
+</template>
+
+<script>
+export default {
+  // Prop :name from $route
+  props: {
+    name: { 
+      type: String,
+      default: 'Vue!'
+    }
+  }
+}
+</script>
+```
