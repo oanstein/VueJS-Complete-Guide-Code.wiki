@@ -6,7 +6,7 @@ https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/16_routing/rou
 
 ## How to create routes
 
-### [/src/main.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/main.js)
+#### [/src/main.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/main.js)
 
 ```Javascript
 import Vue from 'vue'
@@ -42,7 +42,7 @@ new Vue({
 })
 ```
 
-### [/src/routes.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/routes.js)
+#### [/src/routes.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/routes.js)
 
 ```Javascript
 import Home from './components/Home.vue';
@@ -95,7 +95,7 @@ export const routes = [
 ```
 
 
-### [/src/App.vue](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/App.vue)
+#### [/src/App.vue](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/App.vue)
 
 ```Vue
 <template>
