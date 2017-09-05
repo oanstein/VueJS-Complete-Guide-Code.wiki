@@ -206,3 +206,24 @@ export const routes = [
   }
 </script>
 ```
+
+***
+
+## vue-router 2.2: Extract Route Params via "props"
+
+https://github.com/vuejs/vue-router/blob/dev/examples/route-props/app.js
+
+```Javascript
+// Other Code
+const router = new VueRouter({
+  mode: 'history',
+  base: __dirname,
+  routes: [
+    { path: '/', component: Hello }, // No props, no nothing
+    { path: '/hello/:name', component: Hello, props: true }, // Pass route.params to props
+    { path: '/static', component: Hello, props: { name: 'world' }}, // static values
+    { path: '/dynamic/:years', component: Hello, props: dynamicPropsFn } // custom logic for mapping between route and props
+  ]
+})
+// Other Code
+```
