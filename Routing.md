@@ -2,6 +2,42 @@ https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/16_routing/rou
 
 ***
 
+```Javascript
+import Vue from 'vue'
+import VueRouter from 'vue-router' // Import router
+import App from './App.vue'
+import { routes } from './routes'
+
+Vue.use(VueRouter);  // Set up router
+
+const router = new VueRouter({
+  routes,
+  mode: 'history',
+  scrollBehavior (to, from, savedPosition) {
+    if (savedPosition) {
+      return savedPosition;
+    }
+    if (to.hash) {
+      return { selector: to.hash };
+    }
+    return {x: 0, y: 0};
+  }
+});
+
+router.beforeEach((to, from, next) => {
+  console.log('global beforeEach');
+  next();
+});
+
+new Vue({
+  el: '#app',
+  router,
+  render: h => h(App)
+})
+```
+
+***
+
 [/routes/src/routes.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/routes.js)
 
 ```Javascript
