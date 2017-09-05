@@ -2,15 +2,17 @@ https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/16_routing/rou
 
 ***
 
+[/routes/src/main.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/main.js)
+
 ```Javascript
 import Vue from 'vue'
-import VueRouter from 'vue-router' // Import router
+import VueRouter from 'vue-router' // 1.1 Import router
 import App from './App.vue'
-import { routes } from './routes'
+import { routes } from './routes' // 2.1 Import "const routes" from routes.js
 
-Vue.use(VueRouter);  // Set up router
+Vue.use(VueRouter);  // 1.2 Set up router, then create routes.js and export routes
 
-const router = new VueRouter({
+const router = new VueRouter({ // 2.2 Implement routes
   routes,
   mode: 'history',
   scrollBehavior (to, from, savedPosition) {
@@ -66,6 +68,7 @@ const UserDetail = resolve => {
 }
 
 export const routes = [
+  // Create route(s): Each needs a *path* (appended in URL); then set *component* (don't forget import)
   { path: '', name: 'home', components: {
     default: Home,
     'header-top': Header
