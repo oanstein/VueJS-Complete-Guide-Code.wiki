@@ -2,17 +2,17 @@ https://github.com/oanstein/VueJS-Complete-Guide-Code/tree/master/16_routing/rou
 
 ***
 
-[/routes/src/main.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/main.js)
+[/src/main.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/main.js)
 
 ```Javascript
 import Vue from 'vue'
 import VueRouter from 'vue-router' // 1.1 Import router
 import App from './App.vue'
-import { routes } from './routes' // 2.1 Import "const routes" from routes.js
+import { routes } from './routes' // 2.2 Import "const routes" from routes.js
 
 Vue.use(VueRouter);  // 1.2 Set up router, then create routes.js and export routes
 
-const router = new VueRouter({ // 2.2 Implement routes
+const router = new VueRouter({ // 2.3 Implement routes
   routes,
   mode: 'history',
   scrollBehavior (to, from, savedPosition) {
@@ -40,7 +40,7 @@ new Vue({
 
 ***
 
-[/routes/src/routes.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/routes.js)
+[/src/routes.js](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/routes.js)
 
 ```Javascript
 import Home from './components/Home.vue';
@@ -68,7 +68,7 @@ const UserDetail = resolve => {
 }
 
 export const routes = [
-  // Create route(s): Each needs a *path* (appended in URL); then set *component* (don't forget import)
+  // 2.1 Create route(s): Each needs a *path* (appended in URL); then set *component* (don't forget import)
   { path: '', name: 'home', components: {
     default: Home,
     'header-top': Header
@@ -90,4 +90,75 @@ export const routes = [
 
   { path: '*', redirect: '/'}
 ];
+```
+
+***
+
+[/src/App.vue](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/16_routing/routes/src/App.vue)
+
+```Vue
+<template>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12 col-sm-8 col-sm-offset-2 col-md-6 col-md-offset-3">
+                <h1>Routing</h1>
+                <hr>
+
+                <!-- 3.1 Mark place where route should be loaded (here named with "header-top") -->
+                <router-view name="header-top"></router-view>
+                
+                <transition name="slide" mode="out-in">
+                  <router-view></router-view>
+                </transition>
+      
+                <router-view name="header-bottom"></router-view>
+            </div>
+        </div>
+    </div>
+</template>
+
+<script>
+  import Header from './components/Header.vue';
+
+  export default {
+    components: {
+      appHeader: Header
+    }
+  }
+</script>
+
+<style>
+  .slide-leave-active {
+    transition: opacity 1s ease;
+    opacity: 0;
+    animation: slide-out 1s ease-out forwards;
+  }
+
+  .slide-leave {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .slide-enter-active {
+    animation: slide-in 1s ease-out forwards;
+  }
+
+  @keyframes slide-out {
+    0% {
+      transform: translateY(0);
+    }
+    100% {
+      transform: translateY(-30px);
+    }
+  }
+
+  @keyframes slide-in {
+    0% {
+      transform: translateY(-30px);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+</style>
 ```
