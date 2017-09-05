@@ -50,7 +50,7 @@
     * [Assignment: Super Quiz](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Assignment:-Super-Quiz)
 * **15_http**
     * vue-resource
-* **16_routing**
+* **16 [Routing](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Routing)**
     * routes
 * **17_vuex**
     * state_management
