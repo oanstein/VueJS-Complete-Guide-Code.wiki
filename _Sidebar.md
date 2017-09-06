@@ -53,7 +53,7 @@
 * **16 [Routing](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Routing)**
     * routes
 * **17_vuex**
-    * state_management
+    * [State Management](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/State-Management)
     * vuex_master
 * **18 [Final Project](https://github.com/oanstein/VueJS-Complete-Guide-Code/wiki/Final-Project)**
     * the_stock_trader_app
