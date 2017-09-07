@@ -26,3 +26,8 @@ Changes the state. Mutations are committed, which will update the state (and all
 > Note: Mutations have to run synchronously!
 
 ![state_mamagement_mutations](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_mamagement_mutations.png?raw=true)
+
+## Actions
+> For synchronous tasks
+
+![state_mamagement_actions](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_mamagement_actions.png?raw=true)
