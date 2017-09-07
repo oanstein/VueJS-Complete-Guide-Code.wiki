@@ -1,1 +1,13 @@
-test
+## Why Vuex for State Management
+
+***
+
+### Issue 1
+![state_management_parent_child](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_management_parent_child.png?raw=true)
+
+***
+
+### Issue 2
+![state_management_event_bus](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_management_event_bus.png?raw=true)
+
+***
