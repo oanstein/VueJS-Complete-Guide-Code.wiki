@@ -1,5 +1,5 @@
 ## Why Vuex for State Management
-
+Images Source: https://www.udemy.com/vuejs-2-the-complete-guide/learn/v4/t/lecture/5976746
 ***
 
 ### Issue 1
