@@ -22,4 +22,7 @@ Images Source: https://www.udemy.com/vuejs-2-the-complete-guide/learn/v4/t/lectu
 
 ## Mutations ("Setters")
 Changes the state. Mutations are committed, which will update the state (and all components)
+
+> Note: Mutations have to run synchronously!
+
 ![state_mamagement_mutations](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_mamagement_mutations.png?raw=true)
