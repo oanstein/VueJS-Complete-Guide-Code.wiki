@@ -2,15 +2,20 @@
 Images Source: https://www.udemy.com/vuejs-2-the-complete-guide/learn/v4/t/lecture/5976746
 ***
 
-### Issue 1
+#### Issue 1
 ![state_management_parent_child](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_management_parent_child.png?raw=true)
 
 ***
 
-### Issue 2
+#### Issue 2
 ![state_management_event_bus](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_management_event_bus.png?raw=true)
 
 ***
 
-### Solution 
+#### Solution 
 ![state_management_central_state](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_management_central_state.png?raw=true)
+
+***
+
+## Getters
+![state_mamagement_getters](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_mamagement_getters.png?raw=true)
