@@ -11,3 +11,6 @@
 ![state_management_event_bus](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_management_event_bus.png?raw=true)
 
 ***
+
+### Solution 
+![state_management_central_state](https://github.com/oanstein/VueJS-Complete-Guide-Code/blob/master/VueImages/state_management_central_state.png?raw=true)
