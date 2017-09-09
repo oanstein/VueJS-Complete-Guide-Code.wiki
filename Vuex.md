@@ -1,3 +1,6 @@
+## Other Resources
+* [How To Migrate to Vuex's New Module Namespacing (https://metricloop.com/blog)](https://metricloop.com/blog/how-to-migrate-to-vuexs-new-module-namespacing)
+
 ## Why Vuex for State Management
 Images Source: https://www.udemy.com/vuejs-2-the-complete-guide/learn/v4/t/lecture/5976746
 ***
