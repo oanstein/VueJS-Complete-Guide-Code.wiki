@@ -9,7 +9,7 @@ Support Max: [The Vue-JS 2 Complete Guide course on Udemy](https://www.udemy.com
     * **Udemy (Video) – [The Vue-JS 2 Complete Guide course on Udemy](https://www.udemy.com/vuejs-2-the-complete-guide/learn/v4/overview)**
     * goRails (Video) – [Using vueJS with Rails](https://gorails.com/series/using-vuejs-with-rails)
     * Laracasts (Video) – [Learn Vue 2: Step By Step](https://laracasts.com/series/learn-vue-2-step-by-step)
-* Frameworks for VueJS
+* Style Frameworks for VueJS
     * [Quasar](https://github.com/quasarframework/quasar)
     * [Bootstrap Vue](https://bootstrap-vue.js.org/)
     * [Bulma](http://bulma.io/) – A modern CSS framework based on Flexbox
